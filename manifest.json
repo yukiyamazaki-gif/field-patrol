@@ -1,0 +1,16 @@
+{
+  "name": "圃場巡回・異常報告",
+  "short_name": "圃場巡回",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6fb",
+  "theme_color": "#7952a1",
+  "icons": [
+    {
+      "src": "%E6%AF%9B%E8%99%AB%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
